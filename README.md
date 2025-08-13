@@ -1,36 +1,90 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# IPL T20 Dashboard (Demo)
 
-## Getting Started
+A modern, responsive IPL T20 dashboard built with Next.js (App Router), React, TypeScript, and Tailwind CSS.  
+Showcases live match info, upcoming schedule, and points table with a clean, mobile-friendly UI.
 
-First, run the development server:
+> **Note:** This project uses only dummy data. Web scraping of `iplt20.com` is intentionally **not implemented** due to legal and CORS restrictions.
+
+---
+
+## 🛠 Tech Stack
+
+- **Next.js 14** (App Router)
+- **React + TypeScript**
+- **Tailwind CSS** (utility-first styling)
+- **Lucide React** (icon set)
+- **API Route** (`/api/scrape`) serving structured mock data
+
+---
+
+## ✨ Features
+
+- **Mobile-first, responsive UI** inspired by professional sports dashboards
+- **Tabs navigation:**  
+  - **Overview:** Live match card, key stats, upcoming matches preview  
+  - **Schedule:** Scrollable list of all upcoming matches  
+  - **Points Table:** Tournament standings with NRR coloring
+- **Live match card:**  
+  - Team logos, scores, overs, batsmen, bowler, last over balls
+- **Upcoming matches grid:**  
+  - Date, time, venue, team logos
+- **Stats cards:**  
+  - Total teams, matches played, highest score, table leader
+- **Points table:**  
+  - Playoff qualification highlight, NRR color coding, sticky header
+- **Online/offline indicator** in header
+- **Periodic refresh:** Data updates every 30 seconds during live matches
+- **Disclaimer banner:** Clearly states use of dummy data and no scraping
+- **Clean, modern UI:**  
+  - Soft colors, rounded corners, subtle shadows, light gray borders
+  - Accessible color contrast and hover effects
+
+---
+
+## 🚀 Getting Started
+
+1. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+
+2. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+3. **Open in browser:**  
+   [http://localhost:3000](http://localhost:3000)
+
+---
+
+## 📊 Data Source
+
+- Data is served from the local API route:  
+  `GET /api/scrape`
+- Returns curated dummy data for matches and points table, plus a timestamp and disclaimer
+
+---
+
+## ⚠️ Notes on Scraping
+
+- **Web scraping of `iplt20.com` is NOT implemented** due to legal and CORS restrictions.
+- This repository intentionally avoids scraping and uses mock data only.
+
+---
+
+## 🌐 Deploy
+
+You can deploy the app to Vercel:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm run build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Then follow [Vercel’s deployment guide](https://vercel.com/docs/concepts/deployments/importing-a-project) for importing this repo.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📄 License
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
